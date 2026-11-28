@@ -26,6 +26,7 @@ The purpose of this repository is to keep our notebooks, datasets, code, visuali
 | [Assignment 3](./Assignment3/Assignment3.ipynb) | Sampling Distributions and Estimation | Sampling distributions, CLT and law of large numbers, sensor mean estimation, t and bootstrap intervals, Wilson and Wald proportion intervals, sample-size planning, AI-use statement, and overall conclusion | Completed |
 | [Assignment 4](./Assignment4/Assignment4.ipynb) | One- and Two-Sample Tests | One-sample t and exact binomial tests, Wilson intervals, Welch's two-sample t test, paired t test, two-proportion z test and risk-difference interval, assumption diagnostics, practical significance, AI-use statement, and overall conclusion | Completed |
 | [Assignment 5](./Assignment5/Assignment5.ipynb) | ANOVA and Simple Linear Regression | Classical and Welch one-way ANOVA, residual diagnostics, Tukey HSD, eta squared, simple linear regression, slope test, R² and correlation, residual and influence diagnostics, confidence and prediction intervals, extrapolation, AI-use statement, and overall conclusion | Completed |
+| [Assignment 6](./Assignment6/Assignment6.ipynb) | Categorical Data and Chi-Square Analysis | Safety-event frequency analysis, goodness of fit, site homogeneity, Pearson residuals, Cramér's V, permutation testing, Fisher's exact test, AI-use statement, and overall conclusion | Completed |
 | Future assignments                              | To be added                                | New notebooks and supporting files will be listed here as the course continues                                                                                                                | Not started |
 
 ## Repository structure
@@ -51,6 +52,9 @@ A typical structure is:
     ├── Assignment5/
     │   └── Assignment5.ipynb
     │
+    ├── Assignment6/
+    │   └── Assignment6.ipynb
+    │
     ├── data/
     │   ├── assignment01_digital_services.csv
     │   ├── assignment01_smart_building.csv
@@ -61,7 +65,8 @@ A typical structure is:
     │   ├── assignment04_coating_durability.csv
     │   ├── assignment04_energy_retrofit.csv
     │   ├── assignment05_composite_strength.csv
-    │   └── assignment05_pump_energy.csv
+    │   ├── assignment05_pump_energy.csv
+    │   └── assignment06_safety_events.csv
     │
     └── README.md
 
@@ -72,6 +77,8 @@ Assignment 3 uses `assignment03_sensor_calibration.csv` for estimating the mean 
 Assignment 4 reuses the Assignment 3 datasets for a one-sample t test of mean sensor calibration error against zero and a one-sided exact binomial test of the false-rejection probability against the 5% target. It uses `assignment04_coating_durability.csv` to compare independent standard and modified coating processes with Welch's t test, and `assignment04_energy_retrofit.csv` to analyse paired before/after building-energy measurements. The software-configuration comparison uses aggregate SLA-failure counts defined directly in the notebook (38 of 300 requests for A and 22 of 320 for B), rather than a separate CSV file.
 
 Assignment 5 uses `assignment05_composite_strength.csv` to compare mean composite strength across four curing methods and `assignment05_pump_energy.csv` for simple linear regression of energy use on pump flow rate. Parts 1–2 contain the ANOVA analysis, including diagnostics, Welch's sensitivity analysis, Tukey comparisons and eta squared. Parts 3–4 contain the regression analysis: the fitted line, slope test, R² and correlation, residual diagnostics, leverage and Cook's distance, confidence and prediction intervals at 70 L/min, and a discussion of extrapolation. Part 5 contains the AI-use statement and the overall conclusion.
+
+Assignment 6 uses `assignment06_safety_events.csv` to analyse categorical safety-event counts across four event types and three sites. It includes frequency and row-percentage tables, bar charts, goodness of fit to a historical event mix, Pearson chi-square homogeneity testing across sites, observed and expected counts, Pearson and adjusted residuals, Cramér's V, a seeded permutation check, and Fisher's exact test for a sparse 2×2 interlock table. Part 5 contains the AI-use statement and the overall conclusion.
 
 ## Requirements
 
