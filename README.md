@@ -80,6 +80,12 @@ Assignment 5 uses `assignment05_composite_strength.csv` to compare mean composit
 
 Assignment 6 uses `assignment06_safety_events.csv` to analyse categorical safety-event counts across four event types and three sites. It includes frequency and row-percentage tables, bar charts, goodness of fit to a historical event mix, Pearson chi-square homogeneity testing across sites, observed and expected counts, Pearson and adjusted residuals, Cramér's V, a seeded permutation check, and Fisher's exact test for a sparse 2×2 interlock table. Part 5 contains the AI-use statement and the overall conclusion.
 
+## Group project
+
+The completed [Group project notebook](./Group_project/Group_project.ipynb) presents an integrated building-energy analysis. It uses `assignment04_energy_retrofit.csv` and `assignment01_smart_building.csv` as complementary evidence to evaluate a retrofit decision. The notebook includes a reproducible data audit, before-minus-after paired differences, a paired one-sample t analysis, a seeded percentile bootstrap interval, a simple regression of energy use on outdoor temperature, residual diagnostics, practical-threshold interpretation, an integrated recommendation, limitations, and an AI-use statement.
+
+The project follows the same conventions as the assignments: Markdown cells state the question and assumptions, Python cells perform the calculations, figures have labelled units, and each major result is followed by a contextual interpretation. The two datasets are not merged row-by-row because they represent different observational designs.
+
 ## Requirements
 
 The notebooks use **Python 3** together with the following main packages:
